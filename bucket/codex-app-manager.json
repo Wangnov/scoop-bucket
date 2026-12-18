@@ -1,12 +1,12 @@
 {
-  "version": "0.5.22",
+  "version": "0.5.23",
   "description": "Installer, updater, and uninstaller for the official Codex desktop app (with built-in self-update)",
   "homepage": "https://github.com/Wangnov/Codex-App-Manager",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Wangnov/Codex-App-Manager/releases/download/v0.5.22/CodexAppManager_0.5.22_x64-setup.exe#/dl.7z",
-      "hash": "730785863071dbd5c053e677dc2b72b8bfd7b3c25e480f0fcb030b9d9d34658e"
+      "url": "https://github.com/Wangnov/Codex-App-Manager/releases/download/v0.5.23/CodexAppManager_0.5.23_x64-setup.exe#/dl.7z",
+      "hash": "686cd7476d1efc28674b74b29bbbaa52e3434d68393118b5e97c5fcfb582f3f0"
     }
   },
   "pre_install": [
